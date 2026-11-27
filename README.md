@@ -48,7 +48,7 @@ refuses datacenter addresses, so runs go out through a US residential proxy by d
    `3814816`, or a debtor name. Terms are limited to 49 characters, the registry's own limit.
 4. *(Optional)* Open **Business entity filters** or **UCC lien filters** to narrow by entity
    type, status, lien type or a date range.
-5. *(Optional)* Under **Limits & connection**, raise **Detail level** from *Search results only*
+5. *(Optional)* Under **Limits**, raise **Detail level** from *Search results only*
    to *Full profile*, *Filing history* or *Download documents*, and set **Maximum results per
    search**.
 6. Click **Save & start**. Records stream into the dataset as they are extracted, so a large
@@ -266,8 +266,8 @@ Only the first is routine. The other four are distress signals.
 ### Why does this Actor need a residential proxy?
 
 The registry refuses datacenter addresses — verified against both plain datacenter egress and
-Apify's datacenter proxy. So runs go out through a **US residential proxy** by default, and you
-should leave that setting alone.
+Apify's datacenter proxy. So every run goes out through a **US residential proxy** automatically —
+there is nothing to configure.
 
 ### Why did my business search return exactly 500 records?
 
